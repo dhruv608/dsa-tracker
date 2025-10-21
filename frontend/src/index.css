@@ -11,6 +11,447 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* Dark Mode Styles */
+body.dark {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+/* ProgressPage Enhanced Styling */
+.progress-page-container {
+  @apply min-h-screen bg-gray-50 dark:bg-gray-900 p-6;
+}
+
+.page-header {
+  @apply flex flex-col lg:flex-row justify-between items-start lg:items-center mb-8 space-y-4 lg:space-y-0;
+}
+
+.header-content {
+  @apply flex-1;
+}
+
+.page-title {
+  @apply flex items-center text-3xl font-bold text-gray-900 dark:text-white mb-2;
+}
+
+.title-icon {
+  @apply w-8 h-8 mr-3 text-yellow-500;
+}
+
+.page-subtitle {
+  @apply text-gray-600 dark:text-gray-300 text-lg;
+}
+
+.header-actions {
+  @apply flex flex-col sm:flex-row items-start sm:items-center space-y-3 sm:space-y-0 sm:space-x-4;
+}
+
+.filter-tabs {
+  @apply flex bg-white dark:bg-gray-800 rounded-lg p-1 shadow-md;
+}
+
+.filter-tab {
+  @apply px-4 py-2 text-sm font-medium rounded-md transition-all duration-200;
+  @apply text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white;
+}
+
+.filter-tab.active {
+  @apply bg-blue-500 text-white shadow-sm;
+}
+
+.btn {
+  @apply inline-flex items-center px-4 py-2 rounded-lg font-medium transition-all duration-200;
+}
+
+.btn-secondary {
+  @apply bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-200;
+  @apply hover:bg-gray-300 dark:hover:bg-gray-600 disabled:opacity-50;
+}
+
+.btn-icon {
+  @apply w-4 h-4 mr-2;
+}
+
+.stats-row {
+  @apply grid grid-cols-1 md:grid-cols-3 gap-6 mb-8;
+}
+
+.stat-card {
+  @apply bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300;
+  @apply border border-gray-200 dark:border-gray-700;
+}
+
+.stat-icon {
+  @apply flex items-center justify-center w-12 h-12 rounded-full bg-gray-100 dark:bg-gray-700 mb-4;
+}
+
+.stat-content {
+  @apply text-center;
+}
+
+.stat-number {
+  @apply text-3xl font-bold text-gray-900 dark:text-white mb-1;
+}
+
+.stat-label {
+  @apply text-sm text-gray-600 dark:text-gray-300 uppercase tracking-wide;
+}
+
+.update-info {
+  @apply flex items-center text-sm text-gray-500 dark:text-gray-400 mb-6;
+  @apply bg-white dark:bg-gray-800 px-4 py-2 rounded-lg border border-gray-200 dark:border-gray-700;
+}
+
+.refreshing-indicator {
+  @apply ml-2 text-blue-500 animate-pulse;
+}
+
+.leaderboard-container {
+  @apply bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden;
+  @apply border border-gray-200 dark:border-gray-700;
+}
+
+.loading-state {
+  @apply flex flex-col items-center justify-center py-16 text-gray-500 dark:text-gray-400;
+}
+
+.loading-icon {
+  @apply w-8 h-8 mb-4;
+}
+
+.empty-state {
+  @apply flex flex-col items-center justify-center py-16 text-gray-500 dark:text-gray-400;
+}
+
+.empty-icon {
+  @apply w-16 h-16 mb-4 text-gray-300 dark:text-gray-600;
+}
+
+.empty-subtitle {
+  @apply text-sm mt-2;
+}
+
+.leaderboard-table-container {
+  @apply overflow-x-auto;
+}
+
+.leaderboard-table {
+  @apply w-full;
+}
+
+.leaderboard-table th {
+  @apply px-6 py-4 text-left text-xs font-medium text-gray-500 dark:text-gray-300 uppercase tracking-wider;
+  @apply bg-gray-50 dark:bg-gray-700 border-b border-gray-200 dark:border-gray-600;
+}
+
+.leaderboard-row {
+  @apply hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors duration-200;
+  @apply border-b border-gray-200 dark:border-gray-700;
+}
+
+.leaderboard-row.top-three {
+  @apply bg-gradient-to-r from-yellow-50 to-orange-50 dark:from-gray-800 dark:to-gray-700;
+}
+
+.rank-cell {
+  @apply px-6 py-4;
+}
+
+.rank-display {
+  @apply flex items-center justify-center;
+}
+
+.user-cell {
+  @apply px-6 py-4;
+}
+
+.user-info {
+  @apply flex flex-col;
+}
+
+.user-name {
+  @apply font-semibold text-gray-900 dark:text-white;
+}
+
+.username {
+  @apply text-sm text-gray-500 dark:text-gray-400;
+}
+
+.solved-cell {
+  @apply px-6 py-4;
+}
+
+.solved-display {
+  @apply flex flex-col items-center;
+}
+
+.solved-number {
+  @apply text-2xl font-bold text-gray-900 dark:text-white;
+}
+
+.solved-label {
+  @apply text-xs text-gray-500 dark:text-gray-400;
+}
+
+.rate-cell {
+  @apply px-6 py-4;
+}
+
+.rate-display {
+  @apply flex items-center justify-center;
+}
+
+.rate-number {
+  @apply text-lg font-semibold;
+}
+
+.progress-cell {
+  @apply px-6 py-4;
+}
+
+.progress-bar-container {
+  @apply flex items-center space-x-3;
+}
+
+.progress-bar-bg {
+  @apply w-24 bg-gray-200 dark:bg-gray-700 rounded-full h-2 flex-1;
+}
+
+.progress-bar-fill {
+  @apply h-2 rounded-full transition-all duration-300;
+}
+
+.progress-text {
+  @apply text-sm font-medium text-gray-600 dark:text-gray-300 min-w-[3rem] text-right;
+}
+
+/* Custom Animation Classes */
+@keyframes slide-in {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-in {
+  animation: slide-in 0.3s ease-out;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .progress-page-container {
+    @apply p-4;
+  }
+  
+  .page-title {
+    @apply text-2xl;
+  }
+  
+  .stats-row {
+    @apply grid-cols-1 gap-4;
+  }
+  
+  .leaderboard-table th,
+  .leaderboard-table td {
+    @apply px-3 py-2;
+  }
+  
+  .solved-number {
+    @apply text-xl;
+  }
+}
+
+/* Users Page Specific Styles */
+.users-page-container {
+  @apply min-h-screen bg-gray-50 dark:bg-gray-900 p-6;
+}
+
+.btn-primary {
+  @apply bg-blue-600 text-white hover:bg-blue-700 disabled:opacity-50;
+}
+
+.btn-cancel {
+  @apply bg-gray-300 text-gray-700 hover:bg-gray-400;
+}
+
+.search-section {
+  @apply mb-6;
+}
+
+.search-bar {
+  @apply relative max-w-md;
+}
+
+.search-icon {
+  @apply absolute left-3 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400;
+}
+
+.search-input {
+  @apply w-full pl-10 pr-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg;
+  @apply bg-white dark:bg-gray-800 text-gray-900 dark:text-white;
+  @apply focus:ring-2 focus:ring-blue-500 focus:border-transparent;
+}
+
+.table-container {
+  @apply bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden;
+  @apply border border-gray-200 dark:border-gray-700;
+}
+
+.users-table {
+  @apply w-full;
+}
+
+.users-table th {
+  @apply px-6 py-4 text-left text-xs font-medium text-gray-500 dark:text-gray-300 uppercase tracking-wider;
+  @apply bg-gray-50 dark:bg-gray-700 border-b border-gray-200 dark:border-gray-600;
+}
+
+.users-table td {
+  @apply px-6 py-4 whitespace-nowrap border-b border-gray-200 dark:border-gray-700;
+}
+
+.username-cell {
+  @apply font-medium text-gray-900 dark:text-white;
+}
+
+.platform-cell {
+  @apply text-sm text-gray-600 dark:text-gray-400;
+}
+
+.progress-cell {
+  @apply text-sm;
+}
+
+.progress-info {
+  @apply flex flex-col;
+}
+
+.solved-count {
+  @apply font-semibold text-gray-900 dark:text-white;
+}
+
+.success-rate {
+  @apply text-gray-500 dark:text-gray-400;
+}
+
+.role-badge {
+  @apply px-2 py-1 text-xs font-semibold rounded-full;
+}
+
+.role-badge.user {
+  @apply bg-green-100 text-green-800 dark:bg-green-800 dark:text-green-100;
+}
+
+.role-badge.admin {
+  @apply bg-purple-100 text-purple-800 dark:bg-purple-800 dark:text-purple-100;
+}
+
+.actions-cell {
+  @apply text-right;
+}
+
+.action-buttons {
+  @apply flex space-x-2 justify-end;
+}
+
+.btn-icon-small {
+  @apply p-1 rounded hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors;
+}
+
+.btn-view {
+  @apply text-blue-600 hover:text-blue-800;
+}
+
+.btn-edit {
+  @apply text-gray-600 hover:text-gray-800;
+}
+
+.icon-sm {
+  @apply w-4 h-4;
+}
+
+.message-banner {
+  @apply flex items-center p-4 mb-6 rounded-lg;
+}
+
+.message-banner.success {
+  @apply bg-green-50 border border-green-200 text-green-800 dark:bg-green-800 dark:text-green-100;
+}
+
+.message-banner.error {
+  @apply bg-red-50 border border-red-200 text-red-800 dark:bg-red-800 dark:text-red-100;
+}
+
+.message-icon {
+  @apply w-5 h-5 mr-2;
+}
+
+/* Modal Styles */
+.modal-overlay {
+  @apply fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50;
+}
+
+.modal {
+  @apply bg-white dark:bg-gray-800 rounded-lg shadow-xl max-w-md w-full mx-4;
+}
+
+.modal-header {
+  @apply flex items-center justify-between p-6 border-b border-gray-200 dark:border-gray-700;
+}
+
+.modal-header h2 {
+  @apply text-lg font-semibold text-gray-900 dark:text-white;
+}
+
+.close-btn {
+  @apply text-gray-400 hover:text-gray-600 text-2xl font-bold;
+}
+
+.modal-form {
+  @apply p-6;
+}
+
+.form-group {
+  @apply mb-4;
+}
+
+.form-group label {
+  @apply block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1;
+}
+
+.form-group input,
+.form-group select {
+  @apply w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg;
+  @apply bg-white dark:bg-gray-700 text-gray-900 dark:text-white;
+  @apply focus:ring-2 focus:ring-blue-500 focus:border-transparent;
+}
+
+.modal-actions {
+  @apply flex space-x-3 justify-end pt-4 border-t border-gray-200 dark:border-gray-700;
+}
+
+/* Avatar Styles */
+.user-avatar-info {
+  @apply flex items-center space-x-3;
+}
+
+.user-avatar {
+  @apply w-10 h-10 rounded-full object-cover border-2 border-gray-200 dark:border-gray-600;
+}
+
+.user-avatar-placeholder {
+  @apply w-10 h-10 rounded-full bg-gradient-to-r from-blue-500 to-purple-600;
+  @apply flex items-center justify-center text-white font-bold text-lg;
+}
+
+.user-details {
+  @apply flex flex-col;
+}
+
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
